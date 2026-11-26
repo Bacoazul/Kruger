@@ -644,11 +644,13 @@ const DEVICES = {
       model:"83GS",
       status:"progreso",
       specs:[
-        ["CPU","⚠️ i5-12450HX o i7-14700HX — confirmar cuál"],
-        ["GPU","RTX 4050 6GB"],
-        ["RAM","⚠️ 16–24GB DDR5 — confirmar valor exacto"],
+        ["CPU","⚠️ i5-12450HX o i5-12600HX (únicas opciones del 15IAX9 según Lenovo PSREF) — confirmar en vivo"],
+        ["GPU","⚠️ RTX 3050 6GB o RTX 4050 6GB — confirmar en vivo"],
+        ["RAM","⚠️ 16 o 24GB DDR5-4800 (2 slots, máx 32GB) — confirmar en vivo"],
         ["Almacenamiento","⚠️ SSD M.2 PCIe Gen4 512GB–1TB — confirmar"],
-        ["Pantalla","⚠️ 15.6\" FHD 144Hz o WQHD 165Hz — confirmar"],
+        ["Pantalla","15.6\" FHD IPS 144Hz (único panel del 15IAX9 según PSREF)"],
+        ["Salidas de video","HDMI 2.1 + USB-C 10Gbps con DisplayPort 1.4 (sin Thunderbolt/USB4)"],
+        ["Monitor externo","HyperX OMEN OLED 27q (lo usa la esposa) — puerto/Hz por confirmar"],
         ["Fecha de compra","—"]
       ],
       links:[
@@ -667,10 +669,35 @@ const DEVICES = {
         ["HDR","DisplayHDR 400, HDR10"],
         ["Curvatura","1500R"],
         ["Puertos","DisplayPort 1.4 (HBR3), HDMI 2.0, USB-C (DP Alt Mode)"],
-        ["Serial (EDID)","T7LMAS0500"],
+        ["Serial (EDID)","T7LMAS025200"],
+        ["Conexión","Torre, DisplayPort — principal, 2560x1440 @ 180Hz (verificado 2026-11-26)"],
         ["Fecha de compra","⚠️ no encontrada en órdenes revisadas"]
       ],
       links:[{label:"📁 Carpeta Drive", url:"https://drive.google.com/drive/folders/1i4iXAZc6-0yGIDharHkeRcvZv_auhd9L"}] },
+    { id:"monitor-samsung", icon:"🖼️", name:"Monitor #2 Torre — Samsung Odyssey G5 G55H", model:"LS27HG550ENXZA, S/N H4CL800782", status:"progreso",
+      specs:[
+        ["Panel","27\" VA curvo 1000R, 2560x1440 (WQHD)"],
+        ["Refresh rate","180Hz solo por DisplayPort (HDMI máx 144Hz), 1ms GtG"],
+        ["HDR","HDR10"],
+        ["Sync","FreeSync / G-Sync Compatible"],
+        ["Puertos","DisplayPort 1.2, HDMI 2.0, Audio Out"],
+        ["Conexión","Torre, DisplayPort — a la derecha del ASUS"],
+        ["⚠️ Estado","Windows lo tiene a 60Hz (2026-11-26) — subir a 180Hz"],
+        ["Fecha de compra","20 nov 2026 — $195.49 CAD (Best Buy CA)"]
+      ],
+      links:[{label:"🌐 Soporte Samsung", url:"https://www.samsung.com/ca/support/model/LS27HG550ENXZA/"}] },
+    { id:"monitor-oled", icon:"🖼️", name:"Monitor laptop — HyperX OMEN OLED 27q", model:"CH0R2AA", status:"progreso",
+      specs:[
+        ["Panel","27\" QD-OLED plano, 2560x1440 (QHD)"],
+        ["Refresh rate","240Hz, 0.03ms GtG"],
+        ["HDR","HDR10, DisplayHDR True Black 400"],
+        ["Sync","G-Sync Compatible + FreeSync Premium"],
+        ["Puertos","2x HDMI 2.1, DisplayPort 1.4, Audio Out (sin USB)"],
+        ["Garantía","HP 3 años, incluye burn-in (con protecciones OLED activas)"],
+        ["Conexión","Laptop LOQ (la usa la esposa) — ⚠️ puerto/Hz por confirmar"],
+        ["Fecha de compra","20 nov 2026 — $405.49 CAD (Best Buy CA)"]
+      ],
+      links:[{label:"🌐 HyperX", url:"https://hyperx.com/products/hyperx-omen-oled-27-inch-qhd-240hz-gaming-monitor-omen-oled-27q"}] },
     { id:"teclado", icon:"⌨️", name:"Teclado", model:"Lenovo Legion K500 RGB Mechanical (GY40T26478)", status:"completo",
       specs:[
         ["Switches","Mecánicos rojos, 50M clicks"],
@@ -760,10 +787,20 @@ const DEVICES = {
         ["Curvatura","1500R, ZeroFrame"],
         ["Sync","AMD FreeSync Premium"],
         ["Puertos","DisplayPort 1.2, 2x HDMI 2.0, Audio Out"],
-        ["⚠️ Estado","No detectado en el último scan EDID — confirmar si sigue conectado"],
+        ["⚠️ Estado","Ya no está en la Torre (EDID 2026-11-26: ASUS + Samsung G5) — ubicación por confirmar"],
         ["Fecha de compra","13 may 2026 — $199.99 CAD"]
       ],
-      links:[{label:"📁 Carpeta Drive", url:"https://drive.google.com/drive/folders/1XaHlA4OoG2sNr70o9C9-JXfbf390mwLp"}] }
+      links:[{label:"📁 Carpeta Drive", url:"https://drive.google.com/drive/folders/1XaHlA4OoG2sNr70o9C9-JXfbf390mwLp"}] },
+    { id:"control-easysmx", icon:"🎮", name:"Control — EasySMX X05 Pro", model:"X05Pro (negro, ASIN B0FRFTJKV8)", status:"progreso",
+      specs:[
+        ["Conexión","2.4GHz (dongle USB), Bluetooth, USB-C con cable"],
+        ["Sticks","Hall effect"],
+        ["Extras","Gatillos 2 etapas con trigger lock, M1/M2 traseros, 1000Hz"],
+        ["Batería","1000 mAh, ~3h de carga"],
+        ["Fecha de compra","24 oct 2026 — Amazon.ca"],
+        ["⚠️ Uso","Asignación sin definir"]
+      ],
+      links:[] }
   ],
   red: [
     { id:"router-bell", icon:"🌐", name:"Router ISP — Bell Giga Hub 2", model:"Sagemcom FAST5697", status:"completo",
